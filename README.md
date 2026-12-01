@@ -60,4 +60,4 @@ icon.svg            # 侧栏图标
 
 ## License
 
-未声明。使用前请与作者确认。
+[MIT](LICENSE) © 2026 id7869

@@ -3,6 +3,10 @@
   "version": "1.4.0",
   "private": true,
   "description": "A colorful, persistent sticky-note wall in the DSH sidebar.",
+  "license": "MIT",
+  "repository": { "type": "git", "url": "git+https://github.com/id7869/dsh-sticky-notes.git" },
+  "homepage": "https://github.com/id7869/dsh-sticky-notes#readme",
+  "bugs": { "url": "https://github.com/id7869/dsh-sticky-notes/issues" },
   "type": "module",
   "exports": {
     ".": "./index.js",
